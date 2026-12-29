@@ -199,3 +199,13 @@ footer p{font-size:14.5px;color:var(--muted);margin:0 0 10px}
 
 /* wide tables scroll sideways on a phone instead of running off the page */
 @media(max-width:620px){table:not(.grades){display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+
+.video{display:flex;gap:18px;align-items:center;background:var(--card);color:var(--ink);text-decoration:none;
+  border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:20px 22px;margin:22px 0 12px}
+.video:hover{color:var(--ink);background:var(--tint);border-color:var(--accent)}
+.video .play{flex:none;width:56px;height:56px;border-radius:50%;background:var(--accent);position:relative}
+.video .play::after{content:"";position:absolute;left:22px;top:17px;border-style:solid;border-width:11px 0 11px 17px;
+  border-color:transparent transparent transparent #fff}
+.video .vt b{display:block;font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.25;margin-bottom:4px}
+.video .vt span{display:block;color:var(--muted);font-size:16px;line-height:1.5}
+.video .vt .tag{display:inline-block;margin-top:10px;font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:var(--accent)}
