@@ -12,6 +12,7 @@ import pathlib, re, sys
 import markdown
 import chart
 import diagrams
+import ext_links
 from leak_scan import scan
 
 HERE = pathlib.Path(__file__).parent
@@ -311,9 +312,9 @@ for src in sorted(DOCS.glob("*.md")):
                         '<meta property="article:author" content="https://homeschoolhubweekly.com/about.html">\n'
                         % (pub, mod))
         ld_dates = '\n  "datePublished":"%s","dateModified":"%s",' % (pub, mod)
-    out.write_text(TEMPLATE.format(title=title, slug=slug, body=body, blurb=blurb,
+    out.write_text(ext_links.fix(TEMPLATE.format(title=title, slug=slug, body=body, blurb=blurb,
                                    page_title=page_title(title),
-                                   article_meta=article_meta, ld_dates=ld_dates))
+                                   article_meta=article_meta, ld_dates=ld_dates)))
     built += 1
 
     if "{{" in body or "{%" in body:

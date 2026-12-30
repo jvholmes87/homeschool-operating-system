@@ -264,3 +264,6 @@ details.more[open]>summary::after{content:"\2212"}
 details.more[open]{padding-bottom:6px}
 details.more>summary h3{display:inline;margin:0;font-size:inherit;color:inherit}
 @media print{details.more>*{display:block}}
+
+/* the three-year grade table is wider than a phone: let it scroll sideways */
+@media(max-width:560px){table.grades{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
