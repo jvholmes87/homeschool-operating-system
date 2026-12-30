@@ -14,6 +14,14 @@ Order matters: the student works straight down it.
 8. "Before you say you are finished" checklist
 9. Study pages at the back, removable
 
+### Two shapes of day
+
+The structure below was built for **full days** (the first grading period, about 4–5 hours
+of work). Since December 2026 the program runs **short mornings**: about three hours of
+work, one main subject then the four daily skills, one 15-minute break, and a final row
+that reads *End of school*. Finishing early is free time, not extra work. Anything else
+that day (tutoring homework, review with the parent) goes in a note after *End of school*.
+
 ### Breaks are printed, not improvised
 
 Breaks appear as **numbered items in the running order**, not as a footnote:
