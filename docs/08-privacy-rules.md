@@ -25,6 +25,8 @@ What locates a child is not a place on its own. It is a **place plus a time plus
 recognize her**. Any two of those three are inert; all three together are the safety
 problem, however ordinary the activity.
 
+{{chart:place-time}}
+
 So the rule is drawn around the combination, not around the word "location":
 
 | Never publish | Publish instead |
