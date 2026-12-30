@@ -3,7 +3,7 @@
 This is a **time and coverage** comparison. It makes no claim about learning outcomes;
 see `07-claims-and-limits.md` for why not.
 
-**Core instruction hours are measured.** The daily packet logs start time, finish time and
+**Core instruction hours come from the daily packet.** It logs start time, finish time and
 total breaks, and the tracker holds every graded result.
 
 **Enrichment hours are estimated** and labelled as such throughout. They are the
@@ -40,14 +40,20 @@ instruction either.
 ## Our homeschool
 
 **Abeka Academy Grade 4 Accredited Video** — 170 video lessons across four grading
-periods, with tests and exams graded by the accrediting body rather than by the parent.
+periods. Quizzes and tests are marked at home with the publisher's answer keys and under
+its rules; the accredited school records every grade, issues the report card, and grades
+Writing itself.
 
-Measured across Days 17–22 of the first grading period:
+Two periods, two shapes of day:
 
-| | Hours |
-|---|---|
-| Working time per school day | 3.9 – 5.3 (mid 4.6) |
-| Per week, 5 school days | **19.6 – 26.7 (mid 23.1)** |
+| | Per school day | Per week, 5 days |
+|---|---|---|
+| First grading period, measured on Days 17–22 | 3.9 – 5.3 hrs (mid 4.6) | **19.6 – 26.7 (mid 23.1)** |
+| Since Dec 2026: short mornings, planned on the packet | 3.1 – 3.4 hrs | **about 15.5 – 17** |
+
+The short-morning plan is deliberately lighter. It runs the same lessons and the same
+tests over more weeks instead of cutting anything, so the grade takes longer to finish
+rather than covering less.
 
 **Important caveat for honest comparison:** those hours cover **eight** subjects — Bible,
 Reading, Language, Writing, Spelling, Arithmetic, History and Science — where the 21.8-hour
@@ -79,15 +85,19 @@ structured time with peers.
 | | Hours per week |
 |---|---|
 | Public elementary, in school | 32.1 — of which 21.8 is core instruction |
-| Our homeschool, core instruction | 19.6 – 26.7 |
-| Our homeschool, core + enrichment | **34.6 – 47.2 structured** |
+| Our homeschool, core instruction, first grading period | 19.6 – 26.7 |
+| Our homeschool, core instruction, short mornings since Dec 2026 | about 15.5 – 17 |
+| Our homeschool, core + enrichment | **30.5 – 47.2 structured** |
 
-**Core instruction is comparable.** The difference is what fills the rest of the week:
-about 10 hours of non-instructional school time, against 15–20 hours of chosen academic
-tutoring, scouting and sport.
+{{chart:our-week}}
 
-That is the whole claim. Not better learning — **the same instructional load in a shorter
-day, with the recovered time spent on things that were chosen rather than inherited.**
+**On longer days, core instruction was comparable.** On short mornings it is lighter by
+design, and the grade runs over more weeks to make up the difference. Either way, the bigger
+gap is what fills the rest of the week: about 10 hours of non-instructional school time,
+against 15–20 hours of chosen academic tutoring, scouting and sport.
+
+That is the whole claim. Not better learning — **the same lessons and tests, in shorter
+days, with the recovered time spent on things that were chosen rather than inherited.**
 
 ## On the socialization question
 

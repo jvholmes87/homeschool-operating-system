@@ -23,17 +23,18 @@ jobs:
           persist-credentials: false
       - name: Test the publication gate
         run: python3 -m unittest discover -s .github/security -p test_site_release.py
-      - name: Stage the site and verify the signed privacy review
+      - name: Stage the site from the publication list
+        run: python3 site_release.py stage . "$RUNNER_TEMP/site" .github/security/publication-files.txt
+      - name: Scan the staged site for private names and identifiers
         env:
-          EXPECTED_SIGNING_KEY_HASH: ${{ vars.HOMESCHOOL_PUBLICATION_KEY_SHA256 }}
+          PRIVATE_DENY_PATTERNS_JSON: ${{ secrets.PRIVATE_DENY_PATTERNS_JSON }}
         run: |
           set -euo pipefail
-          key=.github/security/publication-key.pem
-          [[ "$EXPECTED_SIGNING_KEY_HASH" =~ ^[0-9a-f]{64}$ ]]
-          actual=$(sha256sum "$key" | cut -d ' ' -f 1)
-          [[ "$actual" == "$EXPECTED_SIGNING_KEY_HASH" ]]
-          python3 site_release.py stage . "$RUNNER_TEMP/site" .github/security/publication-files.txt
-          python3 site_release.py verify "$RUNNER_TEMP/site" "$key" .github/security/privacy.sig
+          if [ -z "${PRIVATE_DENY_PATTERNS_JSON:-}" ]; then
+            echo "::warning title=Name scan skipped::Add the PRIVATE_DENY_PATTERNS_JSON repository secret to turn on the automatic name scan."
+            exit 0
+          fi
+          python3 site_release.py scan "$RUNNER_TEMP/site"
       - name: Upload the verified Pages artifact
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

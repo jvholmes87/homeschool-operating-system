@@ -1,6 +1,6 @@
 # What it costs
 
-Our homeschool costs **$5,178 a year**. The cheapest schooling actually available
+Our homeschool costs **$5,221 a year**. The cheapest schooling actually available
 to this family costs **$20,163**. The school on the installation ten minutes away
 costs **$26,676**, and the US government calculated that figure itself.
 
@@ -34,13 +34,13 @@ school on the installation sent us a price.
 | Abeka Grade 4 Video & Books, Accredited enrollment | $1,454.90 | Abeka invoice, 10 Aug 2026 |
 | Tutoring academy — math and Korean, 3 days/week | $1,707.00 | KRW 190,000/month × 12 |
 | Volleyball club, off base | $1,581.22 | KRW 176,000/month × 12 |
-| Shipping graded work to the school | $200.00 | FedEx overnight, $50 × 4 grading periods |
+| Shipping graded work to the school | $242.40 | FedEx, $60.60 × 4 grading periods (first shipment, 23 Nov 2026) |
 | Printer ink | $150.00 | $30/set, replaced every 2–3 months |
 | Youth volleyball, on base | $85.00 | Youth Programs account statement |
 | Scouting | **$0.00** | Annual dues covered by troop cookie sales |
-| **Total** | **$5,178.11** | |
+| **Total** | **$5,220.51** | |
 
-That is **$431.51 a month**, spread across the year.
+That is **$435.04 a month**, spread across the year.
 
 Two of those deserve a sentence.
 
@@ -49,9 +49,9 @@ sells cookies, and the proceeds cover the annual membership. It is the only line
 on this page that costs nothing, and it costs nothing because of work the kids
 did.
 
-**$200 a year to mail homework.** Four times a year the original graded papers
-have to reach Pensacola by a deadline. From an APO box that means FedEx
-overnight, $50 a shipment. A family in Ohio buys a stamp.
+**$242 a year to mail homework.** Four times a year the original graded papers
+have to reach Pensacola by a deadline. From an APO box that means FedEx: the
+first one cost $60.60 and took two days. A family in Ohio buys a stamp.
 
 Abeka ships materials *to* us at no charge, so the shipping cost runs one
 direction only.
@@ -69,14 +69,14 @@ on a page like this, so we left it that way.
 | Option | Per year | Per month | Multiple of ours | Who pays |
 |---|---|---|---|---|
 | Average US homeschool, elementary | $1,295 | $108 | 0.25× | The family |
-| **Our homeschool** | **$5,178** | **$432** | — | The family |
+| **Our homeschool** | **$5,221** | **$435** | — | The family |
 | US microschool, average cost per student | $8,239 | $687 | 1.6× | The family |
 | Austin ISD, the part that reaches instruction | $8,678 | $723 | 1.7× | Taxpayers |
 | US public school, national average per pupil | $16,560 | $1,380 | 3.2× | Taxpayers |
 | International Christian School Pyeongtaek, recurring | $20,163 | $1,680 | 3.9× | The family |
-| ICSP, recurring, with the bus | $22,634 | $1,886 | 4.4× | The family |
+| ICSP, recurring, with the bus | $22,634 | $1,886 | 4.3× | The family |
 | ICSP, first year, all-in | $25,905 | $2,159 | 5.0× | The family |
-| **Osan Elementary School, federally connected** | **$26,676** | **$2,223** | **5.2×** | The family |
+| **Osan Elementary School, federally connected** | **$26,676** | **$2,223** | **5.1×** | The family |
 | Austin ISD, actually spent per student | $27,580 | $2,298 | 5.3× | Taxpayers |
 | Osan Elementary School, non-federally connected | $27,600 | $2,300 | 5.3× | The family |
 
@@ -87,7 +87,8 @@ household actually feels it. The schools themselves bill differently — ICSP
 monthly over the school year, the DoD school in two payments tied to the federal
 fiscal year — so these are for comparison, not a payment schedule.
 
-### Why Austin ISD is in that table twice
+<details class="more" markdown="1">
+<summary>Why Austin ISD is in that table twice</summary>
 
 Austin is not a school we could send her to. It is in the table because it is
 the rare district that publishes its whole ledger, so you can see something the
@@ -116,10 +117,12 @@ That $8,678 is a narrow definition. It is a budget function code, and it
 excludes counselors, nurses, librarians, buses and lunch, which most parents
 would call part of school. The two honest numbers are both in the table above:
 $27,580 is what the district spends, $8,678 is what reaches the classroom, and
-our $5,178 sits between them.
+our $5,221 sits between them.
 
 We are not claiming the three buy the same thing. We are claiming that only one
 of the three publishes what it costs per child without being asked.
+
+</details>
 
 ### The Department of War Education Activity rate
 
@@ -192,7 +195,7 @@ total cost per student is **$8,239**.
 So a microschool costs roughly **60% more** than our homeschool.
 
 The reason is the whole reason, and it is worth saying plainly: **a microschool
-pays an adult.** Our $5,178 buys materials, tutoring and shipping. It does not
+pays an adult.** Our $5,221 buys materials, tutoring and shipping. It does not
 buy anybody's time, because the time is mine and I do not invoice for it. Put a
 salary in and the gap closes immediately.
 
@@ -205,6 +208,9 @@ paid to run it.
 International Christian School Pyeongtaek, the English-language private school
 in the area, for 2026–2027, grade 4:
 
+<details class="more" markdown="1">
+<summary>ICSP, line by line</summary>
+
 | | |
 |---|---|
 | Tuition, USD portion | $4,542.00 |
@@ -216,6 +222,8 @@ in the area, for 2026–2027, grade 4:
 | First-year fees: application, registration, technology | $1,025.70 |
 | First-year Capital Development Fee, non-refundable, KRW 3,000,000 | $2,246.05 |
 | **First year, all in, with the bus** | **$25,905.42** |
+
+</details>
 
 Which produces an odd result worth sitting with: **the DoD school costs more
 than the private international school.** $26,676 against $20,163.
@@ -234,7 +242,7 @@ the same thing. They are not.
 | Tutoring academy — math and Korean | $1,707 | 33% |
 | Sports and scouting | $1,666 | 32% |
 | Curriculum and accredited enrollment | $1,455 | 28% |
-| Shipping and printing | $350 | 7% |
+| Shipping and printing | $392 | 7% |
 
 **Curriculum is 28% of our budget.** The other 72% buys a specialist teaching
 math three days a week, two volleyball programs, and the postage to get graded
@@ -248,8 +256,8 @@ tutoring in a single estimate. Same categories we track.
 
 So the comparison is honest, and the finding is this: **our curriculum line
 alone, $1,455, is larger than the average family's entire education budget.**
-We spend four times the average because we buy an accredited enrollment with
-third-party grading, and because we pay for enrichment most families either do
+We spend four times the average because we buy an accredited enrollment, with
+its official record and rules, and because we pay for enrichment most families either do
 without or get free through a co-op.
 
 A microschool inverts the ratio again. Microschools report spending a median of
@@ -262,7 +270,7 @@ Stack the three up and a pattern falls out:
 | | Total | Of which curriculum | Mostly buys |
 |---|---|---|---|
 | Average US homeschool | $1,295 | most of it | materials |
-| **Our homeschool** | **$5,178** | **$1,455 (28%)** | **services and instruction** |
+| **Our homeschool** | **$5,221** | **$1,455 (28%)** | **services and instruction** |
 | US microschool | $8,239 | a few hundred | adults and a building |
 
 **The more a model costs, the less of it is curriculum.** Teaching material is
@@ -291,8 +299,8 @@ Louisiana now has a flat 3% income tax, which makes the arithmetic short:
 
 | | Amount |
 |---|---|
-| Our qualifying spend | $5,178 |
-| Deduction at 50% | $2,589 |
+| Our qualifying spend | $5,221 |
+| Deduction at 50% | $2,610 |
 | Tax saved at 3% | **about $78** |
 | Most the deduction can ever be worth | about $180 |
 

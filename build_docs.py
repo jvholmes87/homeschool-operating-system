@@ -11,6 +11,8 @@ Run after editing any doc:    python3 build_docs.py
 import pathlib, re, sys
 import markdown
 import chart
+import diagrams
+import ext_links
 from leak_scan import scan
 
 HERE = pathlib.Path(__file__).parent
@@ -29,9 +31,21 @@ TITLES = {
 }
 
 CHARTS = {
+ "roles": diagrams.roles,
+ "place-time": diagrams.place_time,
+
+ "our-week": lambda: chart.segmented(
+    [("Core instruction, short mornings", 16.25, chart.ACCENT),
+     ("Math and Korean tutoring", 10.5, chart.GRAY),
+     ("Scouting and sport", 7.25, "#a9a69c")],
+    "Our homeschool week since December 2026: about 34 structured hours",
+    "Midpoints of the ranges in the tables above. Core hours are the planned working time "
+    "on the daily packet; tutoring and activity hours are the parent's estimates.",
+    unit=" hrs"),
+
  "cost-year": lambda: chart.bars(
     [("Average US homeschool", 1295, False),
-     ("Our homeschool", 5178, True),
+     ("Our homeschool", 5221, True),
      ("US microschool (average)", 8239, False),
      ("US public school", 16560, False),
      ("ICS Pyeongtaek", 20163, False),
@@ -67,15 +81,15 @@ CHARTS = {
     [("Tutoring academy", 1707, True),
      ("Sports and scouting", 1666, True),
      ("Curriculum and enrollment", 1455, True),
-     ("Shipping and printing", 350, True)],
-    "Where our $5,178 goes",
+     ("Shipping and printing", 392, True)],
+    "Where our $5,221 goes",
     "Curriculum is barely a quarter of it. The average US homeschooling family "
     "spends $1,295 on everything combined - almost exactly what we spend on "
     "curriculum alone."),
 
  "cost-month": lambda: chart.bars(
     [("Average US homeschool", 108, False),
-     ("Our homeschool", 432, True),
+     ("Our homeschool", 435, True),
      ("US microschool (average)", 687, False),
      ("US public school", 1380, False),
      ("ICS Pyeongtaek", 1680, False),
@@ -208,7 +222,7 @@ BLURBS = {
         "The rules that keep a child out of a public repository, and the build "
         "step that enforces them instead of trusting anyone to remember.",
     "09-what-it-costs":
-        "Our homeschool costs $5,178 a year. The DoD school ten minutes away costs "
+        "Our homeschool costs $5,221 a year. The DoD school ten minutes away costs "
         "$26,676, by the US government's own calculation. Every line traced to an invoice.",
 }
 
@@ -241,7 +255,7 @@ def page_title(title):
     full = title + " \u2014 Homeschool Hub Weekly"
     return full if len(full) <= 60 else title
 
-md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "attr_list"])
+md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "attr_list", "md_in_html"])
 
 built, problems = 0, []
 for src in sorted(DOCS.glob("*.md")):
@@ -298,9 +312,9 @@ for src in sorted(DOCS.glob("*.md")):
                         '<meta property="article:author" content="https://homeschoolhubweekly.com/about.html">\n'
                         % (pub, mod))
         ld_dates = '\n  "datePublished":"%s","dateModified":"%s",' % (pub, mod)
-    out.write_text(TEMPLATE.format(title=title, slug=slug, body=body, blurb=blurb,
+    out.write_text(ext_links.fix(TEMPLATE.format(title=title, slug=slug, body=body, blurb=blurb,
                                    page_title=page_title(title),
-                                   article_meta=article_meta, ld_dates=ld_dates))
+                                   article_meta=article_meta, ld_dates=ld_dates)))
     built += 1
 
     if "{{" in body or "{%" in body:
@@ -353,8 +367,9 @@ llms = ["# Homeschool Hub Weekly",
         "direction. NHERI, the leading pro-homeschooling research body, states "
         "that the designs used to date do not show homeschooling *causes* the "
         "results it reports.",
-        "- What is claimed is narrower: comparable instructional load in a shorter "
-        "day, third-party assessment, a published method, and measures fixed in "
+        "- What is claimed is narrower: the full curriculum in shorter days, "
+        "assessment under the publisher's rules recorded by an accredited school "
+        "plus a yearly external test, a published method, and measures fixed in "
         "advance.",
         "- The student is never identified. No name, age, photograph or schedule "
         "appears anywhere on this site, by rule.",
@@ -370,7 +385,7 @@ llms.append("- [Who we are](%s/about.html): the parent's background and the "
             "student's week in hours, answering the isolation and qualification "
             "objections." % SITE)
 llms.append("- [The record](%s/record.html): three years of final grades "
-            "from the accrediting body, including the declining subject, and the "
+            "from the accredited school's report cards, including the declining subject, and the "
             "standardized-test plan." % SITE)
 llms.append("- [Coverage benchmark tool](%s/tools/coverage-benchmark.html): free, "
             "runs client-side, compares a homeschool week to the federal figures."
