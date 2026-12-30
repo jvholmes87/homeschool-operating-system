@@ -40,15 +40,22 @@ Four things, all of them checkable:
 
 1. **A single parent can run an accredited program to a documented standard.** The method
    is here. The failure modes are here. Someone else can run it.
-2. **Core instructional load is comparable to a public elementary school's, in a shorter
-   day.** Measured, not estimated — see `06-time-and-coverage.md`.
+2. **The full curriculum fits in shorter days.** In the first grading period core
+   instruction ran 19.6–26.7 hours a week against a public elementary school's 21.8.
+   Since December the plan runs short mornings (about 15.5–17 hours) and takes more weeks
+   instead of cutting lessons — see `06-time-and-coverage.md`.
 3. **The scheduling objection does not describe our homeschool.** Roughly 7 hours a week of
    structured peer activity plus three classroom sessions a week. That is a claim about a
    calendar, not about social development.
-4. **Assessment is third-party.** The accrediting body grades the tests. The parent does not
-   mark the work that determines the record.
+4. **Assessment follows someone else's rules and is recorded outside the home.** The parent
+   marks quizzes and tests with the publisher's answer keys — proctored, closed book, no
+   retakes — and ships them to the accredited school, which records every grade, issues the
+   report card, and grades Writing itself. Bible, Language and Reading quizzes are our own
+   multiple-choice versions; only their scores are sent.
 
-Point 4 is the one that matters most, and it is the one the literature keeps asking for.
+Point 4 is the one the literature keeps asking for, and it is only partly met. The parent
+still marks most of the work. The yearly Iowa test, below, is the part that is fully
+external.
 
 ## Why this is worth publishing
 
@@ -57,15 +64,15 @@ Every critique of homeschool research names the same four defects:
 | Defect | Our homeschool |
 |---|---|
 | Self-selected samples | Still true. N=1, and the family chose this. **Unresolved.** |
-| Self-reported test scores | **Resolved.** An accrediting body grades and records. |
+| Self-reported test scores | **Partly.** Parent-marked under the publisher's rules, recorded by an accredited school, Writing graded by the school; Iowa is fully external. |
 | Method not transparent | **Resolved.** The whole operating model is published. |
 | No controls for family background | Still true. **Unresolved.** |
 
-Two of four, which is two more than most published accounts.
+One resolved and one partly, which is more than most published accounts.
 
 ### The externally comparable number
 
-Everything else here is internal: hours we logged, grades the accrediting body assigned
+Everything else here is internal: hours we logged, grades recorded by the accredited school
 against its own curriculum. None of it can be set beside a public-school cohort.
 
 A **norm-referenced standardized test** can. Abeka supplies the Stanford 10 and the Iowa
@@ -91,8 +98,8 @@ checkable by a stranger, and almost nothing else here is.
 
 Worth noting what it is being measured against: Abeka's own marketing publishes no outcome
 statistics at all — the "Why Abeka" page offers that students "have competed in the
-Olympics" and a parent testimonial, and names no accrediting body. The publisher does not
-fill this gap either. The point of this repository
+Olympics" and a parent testimonial. Abeka names its accreditors (FACCS and MSA CESS) but
+publishes no outcome figures, so the publisher does not fill this gap either. The point of this repository
 is not to settle the question. It is to be the kind of account that could be checked.
 
 ## Reported in advance
