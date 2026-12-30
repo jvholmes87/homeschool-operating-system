@@ -2,19 +2,7 @@
 
 ## Roles
 
-| Role | Does | Never does |
-|---|---|---|
-| **Student** | Works down one packet | Sees an answer key |
-| **Supervisor** | Runs the day, times tests, checks work | Assigns a grade. Guesses. Allows a re-do |
-| **Marker** | Grades everything, keeps the record | — |
-
-Supervisor and marker are **different people** here, and do not share a first language.
-That is not a quirk to work around; it is the constraint the document set is designed for.
-
-If the roles collapse into one person, the documents still work — the supervisor sheet
-simply becomes a checklist for yourself. Keep the split anyway. It forces you to write
-down the rules instead of holding them in your head, which is what makes a program
-auditable.
+{{chart:roles}}
 
 ## Escalation
 

@@ -89,6 +89,8 @@ structured time with peers.
 | Our homeschool, core instruction, short mornings since Dec 2026 | about 15.5 – 17 |
 | Our homeschool, core + enrichment | **30.5 – 47.2 structured** |
 
+{{chart:our-week}}
+
 **On longer days, core instruction was comparable.** On short mornings it is lighter by
 design, and the grade runs over more weeks to make up the difference. Either way, the bigger
 gap is what fills the rest of the week: about 10 hours of non-instructional school time,

@@ -11,6 +11,7 @@ Run after editing any doc:    python3 build_docs.py
 import pathlib, re, sys
 import markdown
 import chart
+import diagrams
 from leak_scan import scan
 
 HERE = pathlib.Path(__file__).parent
@@ -29,6 +30,18 @@ TITLES = {
 }
 
 CHARTS = {
+ "roles": diagrams.roles,
+ "place-time": diagrams.place_time,
+
+ "our-week": lambda: chart.segmented(
+    [("Core instruction, short mornings", 16.25, chart.ACCENT),
+     ("Math and Korean tutoring", 10.5, chart.GRAY),
+     ("Scouting and sport", 7.25, "#a9a69c")],
+    "Our homeschool week since December 2026: about 34 structured hours",
+    "Midpoints of the ranges in the tables above. Core hours are the planned working time "
+    "on the daily packet; tutoring and activity hours are the parent's estimates.",
+    unit=" hrs"),
+
  "cost-year": lambda: chart.bars(
     [("Average US homeschool", 1295, False),
      ("Our homeschool", 5221, True),
@@ -241,7 +254,7 @@ def page_title(title):
     full = title + " \u2014 Homeschool Hub Weekly"
     return full if len(full) <= 60 else title
 
-md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "attr_list"])
+md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "attr_list", "md_in_html"])
 
 built, problems = 0, []
 for src in sorted(DOCS.glob("*.md")):

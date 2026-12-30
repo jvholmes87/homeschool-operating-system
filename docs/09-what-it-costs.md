@@ -87,7 +87,8 @@ household actually feels it. The schools themselves bill differently — ICSP
 monthly over the school year, the DoD school in two payments tied to the federal
 fiscal year — so these are for comparison, not a payment schedule.
 
-### Why Austin ISD is in that table twice
+<details class="more" markdown="1">
+<summary>Why Austin ISD is in that table twice</summary>
 
 Austin is not a school we could send her to. It is in the table because it is
 the rare district that publishes its whole ledger, so you can see something the
@@ -120,6 +121,8 @@ our $5,221 sits between them.
 
 We are not claiming the three buy the same thing. We are claiming that only one
 of the three publishes what it costs per child without being asked.
+
+</details>
 
 ### The Department of War Education Activity rate
 
@@ -205,6 +208,9 @@ paid to run it.
 International Christian School Pyeongtaek, the English-language private school
 in the area, for 2026–2027, grade 4:
 
+<details class="more" markdown="1">
+<summary>ICSP, line by line</summary>
+
 | | |
 |---|---|
 | Tuition, USD portion | $4,542.00 |
@@ -216,6 +222,8 @@ in the area, for 2026–2027, grade 4:
 | First-year fees: application, registration, technology | $1,025.70 |
 | First-year Capital Development Fee, non-refundable, KRW 3,000,000 | $2,246.05 |
 | **First year, all in, with the bus** | **$25,905.42** |
+
+</details>
 
 Which produces an odd result worth sitting with: **the DoD school costs more
 than the private international school.** $26,676 against $20,163.
