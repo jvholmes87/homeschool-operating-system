@@ -209,3 +209,17 @@ footer p{font-size:14.5px;color:var(--muted);margin:0 0 10px}
 .video .vt b{display:block;font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.25;margin-bottom:4px}
 .video .vt span{display:block;color:var(--muted);font-size:16px;line-height:1.5}
 .video .vt .tag{display:inline-block;margin-top:10px;font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:var(--accent)}
+
+/* Holmes Family School mark (about page) */
+.famline{display:flex;align-items:center;gap:12px;margin:0 0 22px}
+.fm{width:40px;height:40px;flex:none}
+.fm.big{width:72px;height:72px}
+.fw{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.42em;color:var(--ink)}
+.fr{flex:none;width:34px;border-top:1.5px solid #c9bfae}
+.fs{font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.22em;color:#a07a2e}
+.famcard{background:var(--card);border:1px solid var(--line);border-top:4px solid #1e5c45;border-radius:8px;padding:24px 26px;margin:18px 0}
+.famlock{display:flex;align-items:center;gap:18px;margin-bottom:16px}
+.famlock .fw{display:block;font-size:26px}
+.famlock .fs{display:block;margin-top:6px;font-size:13px}
+.famcard p{font-size:16.5px}
+.famcard p:last-child{margin-bottom:0}
